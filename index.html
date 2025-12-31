@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ansh Saini – Portfolio</title>
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+
+    <!-- AOS Animation Library -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <nav
+      class="navbar navbar-expand-lg custom-navbar fixed-top"
+      data-aos="fade-down"
+    >
+      <div class="container">
+        <a class="navbar-brand gradient-text fw-bold" href="#">Ansh Saini</a>
+
+        <button
+          class="navbar-toggler"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+            <li class="nav-item">
+              <a href="#about" class="nav-link">About</a>
+            </li>
+            <li class="nav-item">
+              <a href="#skills" class="nav-link">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a href="#experience" class="nav-link">Experience</a>
+            </li>
+            <li class="nav-item">
+              <a href="#projects" class="nav-link">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a href="#education" class="nav-link">Education</a>
+            </li>
+            <li class="nav-item">
+              <a href="#contact" class="nav-link">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- HERO SECTION -->
+    <header
+      id="home"
+      class="hero-modern d-flex align-items-center justify-content-center mt-4"
+    >
+      <div class="container text-center">
+        <span class="badge-opportunity" data-aos="fade-up">
+          Available for opportunities
+        </span>
+
+        <h1 class="hero-title mt-4" data-aos="zoom-in">
+          Hi, I'm <span class="gradient-text" id="typed-name"></span>
+        </h1>
+
+        <p class="hero-subtitle mt-3" data-aos="fade-up" data-aos-delay="100">
+          Computer Science Student & Full Stack Developer
+        </p>
+
+        <div
+          class="mt-4 d-flex justify-content-center gap-3"
+          data-aos="fade-up"
+          data-aos-delay="200"
+        >
+          <a href="#projects" class="btn-modern btn-light-modern"
+            >View My Work</a
+          >
+          <a href="resume.pdf" class="btn-modern btn-dark-modern"
+            ><i class="bi bi-download"></i>&nbsp; Download Resume</a
+          >
+        </div>
+
+        <div class="scroll-down mt-5" data-aos="fade-up" data-aos-delay="300">
+          <a href="#about" class="scroll-arrow">
+            <i class="bi bi-chevron-double-down"></i>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- ABOUT -->
+    <section id="about" class="about-section mt-4 py-5">
+      <!-- Animated Glow -->
+      <div class="container" data-aos="fade-up">
+        <h2 class="section-title text-center mb-4">About Me</h2>
+        <div class="row justify-content-center">
+          <div class="col-lg-10">
+            <div class="about-box">
+              <p class="about-text">
+                An enthusiastic and detail-oriented
+                <b> Computer Science student</b> with a solid foundation in
+                software development and problem-solving. Skilled in multiple
+                programming languages and modern web technologies, I am
+                passionate about creating efficient, user-centric solutions.
+                Dedicated to continuous learning and professional growth, I am
+                eager to contribute to innovative projects and collaborate
+                within a dynamic team environment. <br />Currently serving as a
+                <b>Project Associate</b> at <b>IIT Kanpur</b>, I specialize in
+                developing robust web applications using PHP, Laravel, and CMS
+                platforms like Joomla and Drupal. <br />When I’m not coding, you
+                will find me playing or watching cricket and listening to music.
+                These passions provide the freshness and mental clarity I need
+                to stay fueled and creative in my technical work.
+              </p>
+
+              <div class="about-social mt-4">
+                <a href="#"><i class="bi bi-github"></i></a>
+                <a href="https://www.linkedin.com/in/ansh-saini-0646a1183"
+                  ><i class="bi bi-linkedin"></i
+                ></a>
+                <a href="tel:7905487419">
+                  <i class="bi bi-telephone"></i>
+                </a>
+
+                <a href="mailto:anshsaini504@gmail.com">
+                  <i class="bi bi-envelope"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECH STACK -->
+    <section id="skills" class="tech-section py-5">
+      <div class="container text-center">
+        <h2 class="tech-title mb-3" data-aos="fade-up">Tech Stack</h2>
+        <p class="text-white mb-5" data-aos="fade-up" data-aos-delay="150">
+          Tools and technologies I use to bring ideas to life.
+        </p>
+
+        <div class="row g-4">
+          <!-- HTML -->
+          <div class="col-md-3" data-aos="zoom-in" data-aos-delay="100">
+            <div class="tech-card">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+                width="48"
+                alt="HTML5"
+              />
+              <h5 class="mt-3">HTML5</h5>
+              <p class="text-white small">FRONTEND</p>
+            </div>
+          </div>
+
+          <!-- CSS -->
+          <div class="col-md-3" data-aos="zoom-in" data-aos-delay="150">
+            <div class="tech-card">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+                width="48"
+                alt="CSS3"
+              />
+              <h5 class="mt-3">CSS3</h5>
+              <p class="text-white small">FRONTEND</p>
+            </div>
+          </div>
+
+          <!-- JavaScript -->
+          <div class="col-md-3" data-aos="zoom-in" data-aos-delay="200">
+            <div class="tech-card">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+                width="48"
+                alt="JavaScript"
+              />
+              <h5 class="mt-3">JavaScript</h5>
+              <p class="text-white small">LANGUAGE</p>
+            </div>
+          </div>
+
+          <!-- PHP -->
+          <div class="col-md-3" data-aos="zoom-in" data-aos-delay="250">
+            <div class="tech-card">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg"
+                width="48"
+                alt="PHP"
+              />
+              <h5 class="mt-3">PHP</h5>
+              <p class="text-white small">BACKEND</p>
+            </div>
+          </div>
+
+          <!-- Laravel -->
+          <div class="col-md-3" data-aos="zoom-in" data-aos-delay="300">
+            <div class="tech-card">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg"
+                width="48"
+                alt="Laravel"
+              />
+              <h5 class="mt-3">Laravel</h5>
+              <p class="text-white small">BACKEND FRAMEWORK</p>
+            </div>
+          </div>
+
+          <!-- Docker -->
+          <div class="col-md-3" data-aos="zoom-in" data-aos-delay="350">
+            <div class="tech-card">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg"
+                width="48"
+                alt="Docker"
+              />
+              <h5 class="mt-3">Docker</h5>
+              <p class="text-white small">CONTAINERIZATION</p>
+            </div>
+          </div>
+
+          <!-- Drupal -->
+          <div class="col-md-3" data-aos="zoom-in" data-aos-delay="450">
+            <div class="tech-card">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/drupal/drupal-original.svg"
+                width="48"
+                alt="Drupal"
+              />
+              <h5 class="mt-3">Drupal</h5>
+              <p class="text-white small">CMS</p>
+            </div>
+          </div>
+
+          <!-- Python -->
+          <div class="col-md-3" data-aos="zoom-in" data-aos-delay="500">
+            <div class="tech-card">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+                width="48"
+                alt="Python"
+              />
+              <h5 class="mt-3">Python</h5>
+              <p class="text-white small">LANGUAGE</p>
+            </div>
+          </div>
+
+          <!-- React -->
+          <div class="col-md-3" data-aos="zoom-in" data-aos-delay="550">
+            <div class="tech-card">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
+                width="48"
+                alt="React"
+              />
+              <h5 class="mt-3">React</h5>
+              <p class="text-white small">FRONTEND</p>
+            </div>
+          </div>
+
+          <!-- Node.js -->
+          <div class="col-md-3" data-aos="zoom-in" data-aos-delay="600">
+            <div class="tech-card">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"
+                width="48"
+                alt="Node.js"
+              />
+              <h5 class="mt-3">Node.js</h5>
+              <p class="text-white small">BACKEND</p>
+            </div>
+          </div>
+
+          <!-- SQL (MySQL icon used) -->
+          <div class="col-md-3" data-aos="zoom-in" data-aos-delay="650">
+            <div class="tech-card">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"
+                width="48"
+                alt="SQL"
+              />
+              <h5 class="mt-3">SQL</h5>
+              <p class="text-white small">DATABASE</p>
+            </div>
+          </div>
+
+          <!-- Git -->
+          <div class="col-md-3" data-aos="zoom-in" data-aos-delay="700">
+            <div class="tech-card">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"
+                width="48"
+                alt="Git"
+              />
+              <h5 class="mt-3">Git</h5>
+              <p class="text-white small">VERSION CONTROL</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="py-5">
+      <div class="container">
+        <h2 class="section-title text-center mb-5" data-aos="fade-up">
+          Professional Experience
+        </h2>
+
+        <div class="experience-card" data-aos="fade-right">
+          <h4>Project Associate — Computer Centre, IIT Kanpur</h4>
+          <p><i class="bi bi-calendar"></i> Sept 2025 - Present</p>
+          <ul>
+            <li>
+              Strong organizational and leadership skills in handling project
+              responsibilities.
+            </li>
+            <li>
+              Effective decision-making and problem-solving abilities in
+              technical tasks.
+            </li>
+            <li>
+              Developed and maintained websites using CMS platforms like Joomla
+              and Drupal.
+            </li>
+            <li>
+              Skilled in Bootstrap, PHP, JavaScript, and CSS for frontend and
+              backend development.
+            </li>
+            <li>
+              Created and customized modules, extensions, and plugins to enhance
+              website functionality.
+            </li>
+            <li>Edited and optimized visual assets using Editing Tools.</li>
+          </ul>
+        </div>
+        <div class="experience-card mt-4" data-aos="fade-left">
+          <h4>Freelancer — Kripalu Innovations PVT. LTD.</h4>
+          <p><i class="bi bi-calendar"></i> Oct 2024 - Present</p>
+          <ul>
+            <li>
+              Managed project deployment and server setup on platforms like
+              GoDaddy and Hostinger.
+            </li>
+            <li>
+              Configured websites and applications along with their databases.
+            </li>
+            <li>
+              Handled domain management, DNS settings, and hosting environments.
+            </li>
+            <li>
+              Customized project functionalities as per client requirements.
+            </li>
+            <li>
+              Developed responsive and user-friendly landing pages for clients.
+            </li>
+            <li>
+              Ensured smooth deployment, performance optimization, and
+              troubleshooting during setup.
+            </li>
+          </ul>
+        </div>
+        <div class="experience-card mt-4" data-aos="fade-right">
+          <h4>Web Developer — SIIC, IIT Kanpur</h4>
+          <p><i class="bi bi-calendar"></i> Jan 2024 - Sept 2024</p>
+          <ul>
+            <li>
+              Hands-on experience in PHP and the Laravel framework for
+              developing robust web modules.
+            </li>
+            <li>
+              Developed and implemented modules tailored to management
+              requirements, including Timesheet, Resource Allocation, and Ticket
+              Tracking module.
+            </li>
+            <li>
+              Proficient in Docker for containerization and smooth deployment of
+              applications.
+            </li>
+            <li>
+              Skilled in HTML, CSS, and JavaScript for creating responsive and
+              user-friendly interfaces.
+            </li>
+            <li>
+              Improved overall user experience by enhancing and optimizing web
+              interfaces.
+            </li>
+            <li>
+              Maintained best coding practices and adhered to project
+              requirements throughout development.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="projects-section">
+      <div class="container">
+        <h2 class="section-title mb-5" data-aos="fade-up">Projects</h2>
+
+        <div class="row g-4 justify-content-center">
+          <!-- PROJECT 3 -->
+          <div class="col-md-5" data-aos="fade-right">
+            <div class="project-card">
+              <div class="project-img">
+                <img src="Ticket-module.png" alt="Project Image" />
+              </div>
+
+              <div class="project-content">
+                <h4 class="project-title">Ticket Tracking module</h4>
+                <p class="project-tech">
+                  PHP, Laravel, Bootstrap, MySQL, Docker, HTML, CSS, JavaScript
+                </p>
+                <p class="project-desc">
+                  A role-based system that allows users to raise tickets for
+                  issues within the portal and track them through a complete
+                  workflow—from Pending to Closed. Admins can assign tickets to
+                  IT team members, while IT staff can resolve, reopen, or close
+                  tickets. The module supports file attachments, priority
+                  levels, and automated email notifications at every stage,
+                  ensuring streamlined communication and efficient issue
+                  resolution.
+                </p>
+
+                <!-- <div class="project-buttons">
+                  <a href="#" class="btn-modern btn-light-modern">View Demo</a>
+                  <a href="#" class="btn-modern btn-dark-modern">GitHub</a>
+                </div> -->
+              </div>
+            </div>
+          </div>
+
+          <!-- PROJECT 4 -->
+          <div class="col-md-5" data-aos="fade-left">
+            <div class="project-card">
+              <div class="project-img">
+                <img src="timesheet-module.png" alt="Project Image" />
+              </div>
+
+              <div class="project-content">
+                <h4 class="project-title">
+                  Timesheet & Resource Allocation Module
+                </h4>
+                <p class="project-tech">Python, Django, Bootstrap, MySQL</p>
+                <p class="project-desc">
+                  A role-based workflow management system that enables employees
+                  to log daily work, view assigned tasks, and update progress,
+                  while team leads can assign tasks, allocate resources, and
+                  track employee hours efficiently. The module includes dynamic
+                  timesheets, real-time task status updates, and weekly/monthly
+                  history views, ensuring smooth coordination, accurate time
+                  tracking, and improved productivity across teams.
+                </p>
+
+                <!-- <div class="project-buttons">
+                  <a href="#" class="btn-modern btn-light-modern">View Demo</a>
+                  <a href="#" class="btn-modern btn-dark-modern">GitHub</a>
+                </div> -->
+              </div>
+            </div>
+          </div>
+          <!-- PROJECT 1 -->
+          <div class="col-md-5" data-aos="fade-right">
+            <div class="project-card">
+              <div class="project-img">
+                <img src="OIP (1).jpg" alt="Project Image" />
+              </div>
+
+              <div class="project-content">
+                <h4 class="project-title">Library Management System</h4>
+                <p class="project-tech">
+                  C, Advanced C, Graphics, File Handling
+                </p>
+                <p class="project-desc">
+                  A complete library system for cataloging, borrower management,
+                  and report generation with smooth UI and efficient data flow.
+                </p>
+
+                <!-- <div class="project-buttons">
+                  <a href="#" class="btn-modern btn-light-modern">View Demo</a>
+                  <a href="#" class="btn-modern btn-dark-modern">GitHub</a>
+                </div> -->
+              </div>
+            </div>
+          </div>
+
+          <!-- PROJECT 2 -->
+          <div class="col-md-5" data-aos="fade-left">
+            <div class="project-card">
+              <div class="project-img">
+                <img src="ragman.jpg" alt="Project Image" />
+              </div>
+
+              <div class="project-content">
+                <h4 class="project-title">The Ragman – E-commerce Platform</h4>
+                <p class="project-tech">Python, Django, Bootstrap, MySQL</p>
+                <p class="project-desc">
+                  A scalable e-commerce platform with user authentication,
+                  product cart system, admin panel, and order management.
+                </p>
+
+                <!-- <div class="project-buttons">
+                  <a href="#" class="btn-modern btn-light-modern">View Demo</a>
+                  <a href="#" class="btn-modern btn-dark-modern">GitHub</a>
+                </div> -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="education-section">
+      <div class="container">
+        <h2 class="section-title text-center mb-5">Education</h2>
+
+        <div class="timeline">
+          <!-- ITEM 1 -->
+          <div class="timeline-item right">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card" data-aos="fade-left">
+              <span class="edu-year"
+                ><i class="bi bi-calendar"></i> 2018 – 2022</span
+              >
+              <h4>B.Tech in Computer Science & Engineering</h4>
+              <p>Uttar Pradesh Technical University (AKTU)</p>
+            </div>
+          </div>
+
+          <!-- ITEM 2 -->
+          <div class="timeline-item left">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card" data-aos="fade-right">
+              <span class="edu-year"
+                ><i class="bi bi-calendar"></i> 2017 – 2018</span
+              >
+              <h4>Senior Secondary (12th)</h4>
+              <p>KIEC, Kanpur</p>
+            </div>
+          </div>
+
+          <!-- ITEM 3 -->
+          <div class="timeline-item right">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card" data-aos="fade-left">
+              <span class="edu-year"
+                ><i class="bi bi-calendar"></i> 2015 – 2016</span
+              >
+              <h4>High School (10th)</h4>
+              <p>KIEC, Kanpur</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact-section">
+      <div class="container" data-aos="fade-up">
+        <h2 class="section-title text-center mb-5">Contact Me</h2>
+
+        <div class="row g-4">
+          <div class="col-md-4 text-center">
+            <div class="contact-card" data-aos="zoom-in">
+              <a href="tel:7905487419"
+                ><i class="bi bi-telephone-fill contact-icon"></i
+              ></a>
+              <p class="contact-text">7905487419</p>
+            </div>
+          </div>
+
+          <div class="col-md-4 text-center">
+            <div class="contact-card" data-aos="zoom-in" data-aos-delay="100">
+              <a href="mailto:anshsaini504@gmail.com"
+                ><i class="bi bi-envelope-fill contact-icon"></i
+              ></a>
+              <p class="contact-text">anshsaini504@gmail.com</p>
+            </div>
+          </div>
+
+          <div class="col-md-4 text-center">
+            <div class="contact-card" data-aos="zoom-in" data-aos-delay="200">
+              <i class="bi bi-geo-alt-fill contact-icon"></i>
+              <p class="contact-text">Kanpur, India</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="modern-footer" data-aos="fade-up">
+      © 2025 Ansh Saini — All Rights Reserved
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+    <!-- AOS Script -->
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+
+    <script>
+      AOS.init({
+        duration: 1000,
+        once: true,
+      });
+    </script>
+
+    <script src="script.js"></script>
+  </body>
+</html>
